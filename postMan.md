@@ -16,3 +16,11 @@
 
 
 需要注意的是当有参数是String 类型，它本身又是JSONString.tosString()转过来的用\进行转译
+
+
+2.当传的参数是List时，参数形式如下
+    [
+        {"bgType":"DC","groupName":"AA","name":"test1"},
+        {"bgType":"DZ","groupName":"BB","name":"test2"}
+    
+    ]
